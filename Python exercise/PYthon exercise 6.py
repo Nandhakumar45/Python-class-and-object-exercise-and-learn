@@ -131,3 +131,92 @@ for outer in range(1, 6):
         else:
             print("-", end = "")
     print()
+
+'''
+1. Outer loop runs from 1 to 20.
+2. Inner loop runs from 1 to 20.
+3. If the outer number is divisible by the inner number:
+   - Check whether the inner number is divisible by 2.
+   - If yes, print the outer number and its even factor.
+   - Otherwise, print the outer number and its odd factor.
+'''
+
+for outer in range(1, 21):
+    for inner in range(1, 21):
+
+        if outer % inner == 0:
+
+            if inner % 2 == 0:
+                print(outer, "Even Factor:", inner)
+
+            else:
+                print(outer, "Odd Factor:", inner)
+
+
+'''
+1. Outer loop runs from 1 to 10.
+2. Inner loop runs from 1 to 10.
+3. If the sum of both numbers is greater than 10:
+   - If the sum is divisible by 5, print `Valid Combination`.
+   - Otherwise, print `Invalid Combination`.
+4. Otherwise, print `Sum Below 10`.
+'''
+
+for outer in range(1, 11):
+    for inner in range(1, 11):
+        sum = inner + outer
+        if sum > 10:
+            if sum % 5 == 0:
+                print(outer, inner, "Valid Combination")
+
+            else:
+                print(outer, inner, "Invalid Combination")
+        else:
+            print(outer, inner , "Sum below 10")
+
+'''
+1. Outer loop runs from 1 to 6.
+2. Inner loop runs from 1 to 6.
+3. If the inner number is less than or equal to the outer number:
+   - If the outer and inner numbers are equal, print `*`.
+   - Otherwise, print the inner number.
+4. Otherwise, print a space.
+'''
+
+for outer in range (1, 7):
+    for inner in range(1, 7):
+
+        if inner <= outer:
+            if inner == outer:
+                print("*", end = "\n")
+            else:
+                print(inner, end = "")
+        else:
+            print(end = "")
+
+'''
+1. Outer loop runs from 1 to 10.
+2. Inner loop runs from 1 to 10.
+3. If the outer number is greater than 5:
+   - If the inner number is greater than 5:
+     - Check whether their sum is even.
+     - If even, print `Valid Pair`.
+     - Otherwise, print `Invalid Pair`.
+   - Otherwise, print `Inner Number Below 6`.
+4. Otherwise, print `Outer Number Below 6`.
+'''
+
+for outer in range(1, 11):
+    for inner in range(1, 11):
+        if outer > 5:
+            if inner > 5:
+                total = outer + inner
+                if total % 2 == 0:
+                    print("Valid Pair")
+                else:
+                    print("Invalid Pair")
+            else:
+                print(inner, "Inner number below 6")
+
+        else:
+            print(outer, "Outer number is below 6")

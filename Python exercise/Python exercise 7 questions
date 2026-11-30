@@ -1,0 +1,115 @@
+Understood. **Every exercise must use all four constructs:&#x20;**`for`**,&#x20;**`while`**,&#x20;**`if`**, and&#x20;**`else`**&#x20;in the same program.** The outer `for` loop and inner `while` loop must both perform meaningful work.
+
+Here are 10 revised exercises.
+
+## **10 Python exercises**
+
+### **Exercise 1: Sum validation**
+
+1. Outer `for` loop runs from 1 to 5.
+2. Inner `while` loop runs from 1 to 5.
+3. Calculate the sum of both numbers.
+4. If the sum is greater than 5:
+   - If the sum is divisible by 2, print `Valid Combination`.
+   - Else, print `Invalid Combination`.
+5. Else, print `Sum Below 5`.
+
+### **Exercise 2: Even and odd numbers**
+
+1. Outer `for` loop runs from 1 to 5.
+2. Inner `while` loop runs from 1 to 5.
+3. Calculate the product of both numbers.
+4. If the product is greater than 10:
+   - If the product is even, print `Large Even Number`.
+   - Else, print `Large Odd Number`.
+5. Else, print `Product Below 10`.
+
+### **Exercise 3: Multiplication result**
+
+1. Outer `for` loop runs from 2 to 6.
+2. Inner `while` loop runs from 1 to 5.
+3. Calculate the multiplication result.
+4. If the result is greater than 15:
+   - If the result is divisible by 5, print `Perfect Multiple`.
+   - Else, print `Other Multiple`.
+5. Else, print `Result Below 15`.
+
+### **Exercise 4: Number comparison**
+
+1. Outer `for` loop runs from 1 to 5.
+2. Inner `while` loop runs from 1 to 5.
+3. Compare both numbers.
+4. If the outer number is greater than the inner number:
+   - If the difference is even, print `Greater Even Difference`.
+   - Else, print `Greater Odd Difference`.
+5. Else, print `Outer Number Not Greater`.
+
+### **Exercise 5: Divisibility validation**
+
+1. Outer `for` loop runs from 1 to 5.
+2. Inner `while` loop runs from 1 to 5.
+3. Check whether the outer number is divisible by the inner number.
+4. If it is divisible:
+   - If both numbers are equal, print `Equal Numbers`.
+   - Else, print `Divisible Combination`.
+5. Else, print `Not Divisible`.
+
+### **Exercise 6: Square calculation**
+
+1. Outer `for` loop runs from 1 to 5.
+2. Inner `while` loop runs from 1 to 5.
+3. Calculate the sum of the squares of both numbers.
+4. If the sum is greater than 20:
+   - If the sum is divisible by 2, print `Even Square Sum`.
+   - Else, print `Odd Square Sum`.
+5. Else, print `Square Sum Below 20`.
+
+### **Exercise 7: Salary validation**
+
+1. Outer `for` loop runs from employee 1 to employee 5.
+2. Inner `while` loop runs from 1 to 3.
+3. Calculate the salary using `employee number × attempt number × 5000`.
+4. If the salary is greater than ₹15,000:
+   - If the salary is divisible by 10,000, print `Bonus Eligible`.
+   - Else, print `Normal Salary`.
+5. Else, print `Salary Below Limit`.
+
+### **Exercise 8: Difference validation**
+
+1. Outer `for` loop runs from 1 to 5.
+2. Inner `while` loop runs from 1 to 5.
+3. Calculate the difference between both numbers.
+4. If the difference is greater than zero:
+   - If the difference is divisible by 2, print `Positive Even Difference`.
+   - Else, print `Positive Odd Difference`.
+5. Else:
+   - If the difference is zero, print `Both Numbers Equal`.
+   - Else, print `Negative Difference`.
+
+### **Exercise 9: Login validation**
+
+1. Outer `for` loop runs from user 1 to user 5.
+2. Inner `while` loop allows a maximum of 3 login attempts.
+3. If the attempt number matches the user number:
+   - Print `Login Successful`.
+   - Stop the inner loop.
+4. Else:
+   - Print `Invalid Password`.
+   - Continue to the next attempt.
+5. If all three attempts fail, print `Account Locked`.
+
+### **Exercise 10: Prime number checking**
+
+1. Outer `for` loop runs from 2 to 10.
+2. Inner `while` loop checks divisors starting from 2 up to the outer number minus 1.
+3. If the outer number is divisible by the inner number:
+   - Set the prime status to `False`.
+   - Stop the inner loop.
+4. Else, continue checking the next divisor.
+5. After the inner loop:
+   - If the prime status is `True`, print `Prime Number`.
+   - Else, print `Not a Prime Number`.
+
+**Important:** In every exercise, use both loops and conditional branches in the same program. For nested conditions, use `if-else` as shown.
+
+Start with Exercise 1 and share your code. I'll check whether all four constructs are used correctly.

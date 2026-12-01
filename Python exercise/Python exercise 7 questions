@@ -110,6 +110,3 @@ Here are 10 revised exercises.
    - If the prime status is `True`, print `Prime Number`.
    - Else, print `Not a Prime Number`.
 
-**Important:** In every exercise, use both loops and conditional branches in the same program. For nested conditions, use `if-else` as shown.
-
-Start with Exercise 1 and share your code. I'll check whether all four constructs are used correctly.

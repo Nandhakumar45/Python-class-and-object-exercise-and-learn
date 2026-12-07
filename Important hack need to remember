@@ -1,0 +1,4 @@
+How to set a range in list
+
+numbers = list(range(1, 16))
+print(numbers)

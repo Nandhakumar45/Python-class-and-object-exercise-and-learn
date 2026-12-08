@@ -62,7 +62,75 @@
 #     print(num)
 
 #6
-numbers = [15, 45, 25, 80, 35]
+# # Create a list of 5 numbers
+# numbers = [25, 80, 45, 90, 60]
+#
+# # Assume the first element is the largest
+# largest = numbers[0]
+#
+# # Compare remaining numbers
+# for num in numbers:
+#     if num > largest:
+#         largest = num
+#
+# # Display the largest number
+# print("Largest number is:", largest)
+
+#7
+# numbers = [10, 20, 30, 40, 50]
+# original_list = numbers
+# reversed_list = numbers[::-1]
+#
+# print(original_list)
+# print(reversed_list)
+
+#8
+# for i in range(6):
+#     for j in range(1, i + 1):
+#         print("*",  end="")
+#     print()
+
+#9
+# students = [
+#     ["John", 85, 90, 88],
+#     ["Alice", 92, 87, 95],
+#     ["Bob", 78, 80, 84]
+# ]
+#
+# for student in students:
+#     total = 0
+#
+#     print("Student Name:", student[0])
+#     print("Marks:")
+#
+#     for mark in student[1:]:
+#         print(mark)
+#         total += mark
+#
+#     print("Total Marks:", total)
+#     print()
+
+#10
+secret_number = 25
+guess = int(input("Enter a number:"))
+
+num = True
+
+while num:
+    if guess > 25:
+        print("Too high")
+
+    elif guess < 25:
+        print("Too low")
+
+    else:
+        print("Correct answer")
+        break
+
+    num = False
+
+
+
 
 
 

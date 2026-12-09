@@ -111,23 +111,79 @@
 #     print()
 
 #10
-secret_number = 25
-guess = int(input("Enter a number:"))
+# secret_number = 25
+# while True:
+#     guess = int(input("Enter a number:"))
+#     if guess > 25:
+#         print("Too high")
+#
+#     elif guess < 25:
+#         print("Too low")
+#
+#     else:
+#         print("Correct answer")
+#         break
+#1
+# numbers = [10, 15, 20, 25, 30]
+#
+# even_numbers = []
+# odd_numbers = []
+#
+# for num in numbers:
+#     if num % 2 == 0:
+#         even_numbers.append(num)
+#     else:
+#         odd_numbers.append(num)
+#
+# print("Even numbers:", even_numbers)
+# print("Odd numbers:", odd_numbers)
 
-num = True
+#2
+# numbers = [20, 45, 60, 75, 30, 90]
+#
+# greater = []
+#
+# for num in numbers:
+#     if num > 50:
+#         greater.append(num)
+#
+# print("Numbers greater than 50:", greater)
 
-while num:
-    if guess > 25:
-        print("Too high")
+#3
+# for i in range(1, 21):
+#     if i % 5 != 0:
+#         print(i)
 
-    elif guess < 25:
-        print("Too low")
+#4
+# numbers = [10, 15, 20, 25, 30, 35]
+#
+# num = []
+#
+# for i in numbers:
+#     num.append(i)
+#     if i == 25:
+#         print(num)
+#         print("Number found")
+#         break
 
-    else:
-        print("Correct answer")
-        break
+#5
+student = ("Arun", 22, 75)
+print(student[0])
+print(student[1])
 
-    num = False
+name, age, marks = student
+
+if student[2] > 50:
+
+
+
+
+
+
+
+
+
+
 
 
 

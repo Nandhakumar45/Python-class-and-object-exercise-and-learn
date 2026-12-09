@@ -1,0 +1,433 @@
+Feature	List	Tuple	Set	Dictionary
+Ordered	✅ Yes	✅ Yes	❌ No	✅ Yes (Python 3.7+)
+Changeable (Mutable)	✅ Yes	❌ No	✅ Yes	✅ Yes
+Allows Duplicates	✅ Yes	✅ Yes	❌ No	Keys ❌, Values ✅
+Index Access	✅ Yes	✅ Yes	❌ No	By Key
+Syntax	[]	()	{}	{key:value}
+
+
+Excellent question. Let's go a little deeper into memory storage and hash tables in a beginner-friendly way.
+
+First Important Clarification
+
+Not all Python collections use hash tables.
+
+Data Type	Uses Hash Table?
+List	❌ No
+Tuple	❌ No
+Set	✅ Yes
+Dictionary	✅ Yes
+1. List Memory Storage
+numbers = [10, 20, 30]
+
+
+Memory (simplified):
+
+numbers
+   |
+   V
++-----+-----+-----+
+| 10  | 20  | 30  |
++-----+-----+-----+
+   0     1     2
+
+
+Python maintains positions (indexes):
+
+numbers[0]
+
+
+Python thinks:
+
+Go to position 0
+Return value 10
+
+Real Example
+employees = [
+    "John",
+    "Raj",
+    "Kumar"
+]
+
+
+Memory:
+
+0 -> John
+1 -> Raj
+2 -> Kumar
+
+
+Retrieve:
+
+employees[1]
+
+
+Output:
+
+Raj
+
+2. Tuple Memory Storage
+point = (100, 200)
+
+
+Memory:
+
+0 -> 100
+1 -> 200
+
+
+Almost identical to a list.
+
+Difference:
+
+point[0] = 500
+
+
+Not allowed.
+
+Python protects the data.
+
+3. Dictionary Internals (Hash Table)
+
+Let's take:
+
+employee = {
+    "name": "Nandhakumar",
+    "age": 30
+}
+
+
+Python does NOT store like this:
+
+0 -> name
+1 -> age
+
+
+Instead Python hashes the key.
+
+Step 1
+
+Python runs:
+
+hash("name")
+
+
+Let's imagine:
+
+hash("name") = 1234
+
+
+And
+
+hash("age")
+
+
+returns
+
+5678
+
+Step 2
+
+Python stores internally like:
+
+Hash      Key       Value
+
+1234 ->  name  -> Nandhakumar
+
+5678 ->  age   -> 30
+
+
+Think of it as:
+
++---------------------------+
+| Hash | Key  | Value       |
++---------------------------+
+| 1234 | name | Nandhakumar |
+| 5678 | age  | 30          |
++---------------------------+
+
+When You Search
+employee["name"]
+
+
+Python:
+
+Step 1
+
+Calculates:
+
+hash("name")
+
+
+Output:
+
+1234
+
+Step 2
+
+Directly jumps to:
+
+1234
+
+Step 3
+
+Returns:
+
+Nandhakumar
+
+
+No need to scan the entire collection.
+
+This makes dictionaries very fast.
+
+Visualizing Dictionary
+student = {
+    "id":101,
+    "name":"John",
+    "marks":85
+}
+
+
+Internally:
+
+hash(id)    --> id    --> 101
+
+hash(name)  --> name  --> John
+
+hash(marks) --> marks --> 85
+
+
+When:
+
+student["marks"]
+
+
+Python directly finds:
+
+marks -> 85
+
+4. Set Internals (Hash Table)
+numbers = {10, 20, 30}
+
+
+Python hashes every value.
+
+hash(10) -> bucket A
+
+hash(20) -> bucket B
+
+hash(30) -> bucket C
+
+
+Memory:
+
+Hash      Value
+
+A ------> 10
+
+B ------> 20
+
+C ------> 30
+
+Duplicate Check
+numbers = {10, 20, 20, 30}
+
+
+When Python sees second 20:
+
+hash(20)
+
+
+It finds:
+
+20 already exists
+
+
+So it ignores it.
+
+Result:
+
+{10, 20, 30}
+
+Real Example of Set
+
+Unique usernames:
+
+users = {
+    "admin",
+    "john",
+    "admin",
+    "smith"
+}
+
+
+Internally:
+
+hash(admin) -> stored
+
+hash(john) -> stored
+
+hash(admin) -> already present
+
+skip
+
+hash(smith) -> stored
+
+
+Output:
+
+{'admin', 'john', 'smith'}
+
+Why Hash Tables Are Fast
+
+Suppose 1 million records.
+
+List Search
+if 999999 in numbers:
+
+
+Python may check:
+
+1
+2
+3
+4
+...
+999999
+
+
+Worst case:
+
+1,000,000 comparisons
+
+Set Search
+if 999999 in numbers_set:
+
+
+Python calculates:
+
+hash(999999)
+
+
+Directly jumps to location.
+
+Maybe only:
+
+1 or 2 checks
+
+
+Much faster.
+
+Collision Example
+
+Sometimes two keys may produce the same bucket.
+
+Example (simplified):
+
+hash("name") = 100
+
+hash("username") = 100
+
+
+Both point to:
+
+Bucket 100
+
+
+Python handles this using collision resolution techniques internally.
+
+Bucket 100
+
+name      -> Nandhakumar
+
+username  -> nandha123
+
+
+Python checks the actual key after finding the bucket.
+
+This is why dictionaries still work correctly.
+
+Real Project Examples
+List
+
+Store test cases:
+
+test_cases = [
+    "TC001",
+    "TC002",
+    "TC003"
+]
+
+Tuple
+
+Store screen resolution:
+
+resolution = (
+    1920,
+    1080
+)
+
+Set
+
+Store unique DICOM SOP Instance UIDs:
+
+unique_uids = {
+    uid1,
+    uid2,
+    uid3
+}
+
+
+No duplicates allowed.
+
+Dictionary
+
+Store patient details:
+
+patient = {
+    "patient_id": "P1001",
+    "name": "John",
+    "modality": "CT"
+}
+
+
+Retrieve:
+
+patient["modality"]
+
+
+Output:
+
+CT
+
+Easy Memory Trick
+LIST
+ ↓
+Indexed boxes
+[10][20][30]
+
+TUPLE
+ ↓
+Locked indexed boxes
+(10)(20)(30)
+
+SET
+ ↓
+Hash table of unique values
+10 20 30
+
+DICTIONARY
+ ↓
+Hash table of key-value pairs
+name → John
+age  → 30
+
+
+As a tester learning Python, you'll typically use:
+
+List → test data, file names, results
+Dictionary → API responses, JSON data, patient information
+Set → unique IDs, duplicate detection
+Tuple → fixed coordinates, dimensions, configuration values
+
+In automation testing (Playwright, API testing, JSON handling), Lists and Dictionaries are used 90% of the time.

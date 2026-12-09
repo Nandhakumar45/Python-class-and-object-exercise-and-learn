@@ -167,13 +167,61 @@
 #         break
 
 #5
-student = ("Arun", 22, 75)
-print(student[0])
-print(student[1])
+# student = ("Arun", 22, 75)
+# print("Name", student[0])
+# print("Age", student[1])
+#
+# name, age, marks = student
+# print("Marks", marks)
+# if marks > 50:
+#     print("Result: Pass")
+# else:
+#     print("Result: Fail")
 
-name, age, marks = student
+#6
+# numbers = [10, 20, 10, 30, 20, 40]
+#
+# unique_numbers = set()
+#
+# for num in numbers:
+#     unique_numbers.add(num)
+#
+# print("Unique numbers:", unique_numbers)
 
-if student[2] > 50:
+#7
+# shopping_list = []
+# shopping_list.append("Milk")
+# shopping_list.append("Bread")
+# shopping_list.append("Eggs")
+# #print(shopping_list)
+# shopping_list.remove("Bread")
+# #print(shopping_list)
+#
+# if "Milk" in shopping_list:
+#     print("Milk available")
+#
+# for item in shopping_list:
+#     print(item)
+
+#10
+students = [
+    ("Arun", 75),
+    ("Bala", 40),
+    ("Charan", 85)
+]
+
+for name, marks in students:
+    if marks >= 50:
+        print(name, marks, "Pass")
+    else:
+        print(name, marks, "Fail")
+
+
+
+
+
+
+
 
 
 

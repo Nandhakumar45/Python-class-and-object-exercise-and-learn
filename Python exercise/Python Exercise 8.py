@@ -204,17 +204,17 @@
 #     print(item)
 
 #10
-students = [
-    ("Arun", 75),
-    ("Bala", 40),
-    ("Charan", 85)
-]
-
-for name, marks in students:
-    if marks >= 50:
-        print(name, marks, "Pass")
-    else:
-        print(name, marks, "Fail")
+# students = [
+#     ("Arun", 75),
+#     ("Bala", 40),
+#     ("Charan", 85)
+# ]
+#
+# for name, marks in students:
+#     if marks >= 50:
+#         print(name, marks, "Pass")
+#     else:
+#         print(name, marks, "Fail")
 
 
 

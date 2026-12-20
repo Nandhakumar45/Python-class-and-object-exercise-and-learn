@@ -1,0 +1,134 @@
+
+# **1. List – 8 important methods**
+
+| No. | Method      | Purpose                    |
+| --- | ----------- | -------------------------- |
+| 1   | `append()`  | Add one element            |
+| 2   | `extend()`  | Add multiple elements      |
+| 3   | `insert()`  | Add at a specific position |
+| 4   | `remove()`  | Remove by value            |
+| 5   | `pop()`     | Remove by index            |
+| 6   | `sort()`    | Sort elements              |
+| 7   | `reverse()` | Reverse the list           |
+| 8   | `count()`   | Count occurrences          |
+
+**Example:**
+
+```
+fruits = ["apple", "banana", "mango"]
+fruits.append("orange")
+fruits.extend(["grapes", "kiwi"])
+fruits.insert(1, "watermelon")
+fruits.remove("banana")
+fruits.pop()
+fruits.sort()
+fruits.reverse()
+print(fruits)
+print(fruits.count("apple"))
+```
+
+# **2. Tuple – 2 important methods**
+
+Both methods are important
+
+| No. | Method    | Purpose               |
+| --- | --------- | --------------------- |
+| 1   | `count()` | Count occurrences     |
+| 2   | `index()` | Find element position |
+
+```
+numbers = (10, 20, 30, 20, 40)
+print(numbers.count(20))
+print(numbers.index(30))
+```
+
+# **3. Set – 8 important methods**
+
+| No. | Method           | Purpose                         |
+| --- | ---------------- | ------------------------------- |
+| 1   | `add()`          | Add one element                 |
+| 2   | `update()`       | Add multiple elements           |
+| 3   | `remove()`       | Remove an element               |
+| 4   | `discard()`      | Remove without error if absent  |
+| 5   | `union()`        | Combine two sets                |
+| 6   | `intersection()` | Find common elements            |
+| 7   | `difference()`   | Find elements only in first set |
+| 8   | `pop()`          | Remove an arbitrary element     |
+
+**Example:**
+
+```
+a = {10, 20, 30}
+b = {30, 40, 50}
+a.add(60)
+a.update([70, 80])
+a.remove(20)
+a.discard(100)
+print(a.union(b))
+print(a.intersection(b))
+print(a.difference(b))
+a.pop()
+print(a)
+```
+
+# **4. Dictionary – 8 important methods**
+
+| No. | Method         | Purpose                   |
+| --- | -------------- | ------------------------- |
+| 1   | `keys()`       | Get all keys              |
+| 2   | `values()`     | Get all values            |
+| 3   | `items()`      | Get key-value pairs       |
+| 4   | `get()`        | Retrieve a value          |
+| 5   | `update()`     | Add or update entries     |
+| 6   | `pop()`        | Remove a key              |
+| 7   | `popitem()`    | Remove last inserted pair |
+| 8   | `setdefault()` | Insert key if absent      |
+
+**Example:**
+
+```
+student = {    "name": "Nandha",    "age": 27,    "city": "Salem"}
+print(student.keys())
+print(student.values())
+print(student.items())
+print(student.get("name"))
+student.update({"age": 28})
+student.pop("city")
+student.setdefault("country", "India")
+student.popitem()
+print(student)
+```
+
+# **5. Your learning priority**
+
+# **26 important methods**
+
+Recommended learning set
+**************************************************************************************************
+**List**
+
+8 methods
+
+append, extend, insert, remove, pop, sort, reverse, count
+****************************************************************************************************
+****************************************************************************************************
+**Tuple**
+
+2 methods
+
+count, index
+****************************************************************************************************
+****************************************************************************************************
+**Set**
+
+8 methods
+
+add, update, remove, discard, union, intersection, difference, pop
+****************************************************************************************************
+****************************************************************************************************
+**Dictionary**
+
+8 methods
+
+keys, values, items, get, update, pop, popitem, setdefault
+****************************************************************************************************

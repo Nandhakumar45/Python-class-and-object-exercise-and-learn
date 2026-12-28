@@ -97,24 +97,327 @@ Requirements:
 8. Use list comprehension to extract employee names.
 9. Sort employees based on salary.
 '''
-employees = [
-    ["Arun", 45000, 3],
-    ["Bala", 65000, 7],
-    ["Kumar", 75000, 9],
-    ["Ravi", 35000, 2],
-    ["Suresh", 55000, 6]
-]
-print(employees)
 
-for name, salary, experience in employees:
-    if salary > 50000:
-        print(name, salary)
-employees = True
-while True:
-    if name == "Kumar":
-        break
-    else:
-        continue
-employees.append("Nanndha", 50000, 4)
+# ==========================================
+# EXERCISE 2 - EMPLOYEE SALARY MANAGEMENT
+# ==========================================
+
+# Initial employee data
+# Format: [Name, Salary, Experience]
+
+# employees = [
+#     ["Arun", 45000, 3],
+#     ["Bala", 65000, 7],
+#     ["Kumar", 75000, 9],
+#     ["Ravi", 35000, 2],
+#     ["Suresh", 55000, 6]
+# ]
+#
+#
+# # TASK 1 - Display employee details using nested loops
+#
+# print("\n========== EMPLOYEE DETAILS ==========")
+#
+# labels = ["Name", "Salary", "Experience"]
+#
+# for employee in employees:
+#
+#     for i in range(len(employee)):
+#         print(labels[i], ":", employee[i])
+#
+#     print("------------------------")
+#
+#
+# # TASK 2 - Find employees earning above 50000
+#
+# print("\n========== SALARY ABOVE 50000 ==========")
+#
+# for employee in employees:
+#
+#     if employee[1] > 50000:
+#         print(employee[0], "-", employee[1])
+#
+#
+# # TASK 3 - Nested if-else: Salary eligibility and experience
+#
+# print("\n========== EMPLOYEE ELIGIBILITY ==========")
+#
+# for employee in employees:
+#
+#     name = employee[0]
+#     salary = employee[1]
+#     experience = employee[2]
+#
+#     if salary >= 50000:
+#
+#         if experience >= 5:
+#             print(name, "- Eligible")
+#         else:
+#             print(name, "- Not eligible: Insufficient experience")
+#
+#     else:
+#         print(name, "- Not eligible: Salary below 50000")
+#
+#
+# # TASK 4 - While loop using index
+#
+# print("\n========== WHILE LOOP ==========")
+#
+# index = 0
+#
+# while index < len(employees):
+#
+#     print("Employee:", employees[index][0])
+#     print("Salary:", employees[index][1])
+#
+#     index += 1
+#
+#
+# # TASK 5 - Break when employee name is Kumar
+#
+# print("\n========== BREAK EXAMPLE ==========")
+#
+# for employee in employees:
+#
+#     if employee[0] == "Kumar":
+#         print("Kumar found. Stopping the loop.")
+#         break
+#
+#     print("Checking employee:", employee[0])
+#
+#
+# # TASK 6 - Continue to skip salary below 40000
+#
+# print("\n========== CONTINUE EXAMPLE ==========")
+#
+# for employee in employees:
+#
+#     if employee[1] < 40000:
+#         continue
+#
+#     print(employee[0], "-", employee[1])
+#
+#
+# # TASK 7 - Add a new employee using append()
+#
+# print("\n========== ADD NEW EMPLOYEE ==========")
+#
+# new_employee = ["Vijay", 60000, 5]
+#
+# employees.append(new_employee)
+#
+# print("New employee added successfully!")
+# print(employees)
+#
+#
+# # TASK 8 - List comprehension to extract employee names
+#
+# print("\n========== EMPLOYEE NAMES ==========")
+#
+# employee_names = [
+#     employee[0]
+#     for employee in employees
+# ]
+#
+# print(employee_names)
+#
+#
+# # TASK 9 - Sort employees based on salary
+#
+# print("\n========== SORT BY SALARY ==========")
+#
+# employees.sort(key=lambda employee: employee[1])
+#
+# for employee in employees:
+#     print(employee[0], "-", employee[1])
+#
+#
+# print("\n========== PROGRAM COMPLETED ==========")
 
 
+'''
+1. Display all subjects using a for loop.
+2. Access the first and last subjects using indexing.
+3. Use slicing to display the first three subjects.
+4. Check whether Python exists using if-else.
+5. Use nested conditions to check whether a subject belongs to programming or testing.
+6. Use tuple unpacking for the first four subjects.
+7. Use count() and index() methods.
+8. Use break when you find Selenium.
+9. Create a new tuple by combining another tuple of subjects.
+'''
+
+
+# subjects = (
+#     "Python",
+#     "Java",
+#     "SQL",
+#     "Testing",
+#     "Selenium",
+#     "Playwright"
+# )
+#
+# # 1. Display all subjects
+# print("----- All Subjects -----")
+#
+# for subject in subjects:
+#     print(subject)
+#
+#
+# # 2. First and last elements
+# print("\nFirst Subject:", subjects[0])
+# print("Last Subject:", subjects[-1])
+#
+#
+# # 3. Slicing - First three subjects
+# print("\nFirst Three Subjects:", subjects[:3])
+#
+#
+# # 4. Check whether Python exists
+# print("\n----- Membership Check -----")
+#
+# if "Python" in subjects:
+#     print("Python is Available")
+# else:
+#     print("Python is Not Available")
+#
+#
+# # 5. Nested conditions
+# print("\n----- Subject Categories -----")
+#
+# for subject in subjects:
+#
+#     if subject in ("Python", "Java", "SQL"):
+#
+#         if subject == "Python":
+#             print(subject, "- Programming Language")
+#
+#         else:
+#             print(subject, "- Programming Language")
+#
+#     else:
+#
+#         if subject == "Testing":
+#             print(subject, "- Testing Category")
+#
+#         else:
+#             print(subject, "- Testing Tool")
+#
+#
+# # 6. Tuple unpacking
+# print("\n----- Tuple Unpacking -----")
+#
+# python, java, sql, testing = subjects[:4]
+#
+# print(python)
+# print(java)
+# print(sql)
+# print(testing)
+#
+#
+# # 7. count() and index()
+# print("\n----- Tuple Methods -----")
+#
+# print("Python Count:", subjects.count("Python"))
+# print("SQL Index:", subjects.index("SQL"))
+#
+#
+# # 8. Break when Selenium is found
+# print("\n----- Break Example -----")
+#
+# for subject in subjects:
+#
+#     if subject == "Selenium":
+#         print("Selenium Found!")
+#         break
+#
+#     print("Checking:", subject)
+#
+#
+# # 9. Combine two tuples
+# print("\n----- Tuple Combination -----")
+#
+# new_subjects = ("C++", "JavaScript")
+#
+# combined_subjects = subjects + new_subjects
+#
+# print(combined_subjects)
+
+'''
+Create a dictionary containing five employees and their salaries. 
+Print employees earning more than ₹30,000.
+'''
+
+# employees = {
+#     101:
+# {
+#     "name" : "Nandha",
+#     "salary" : 23000
+# },
+#     102:
+# {
+#     "name" : "kumar",
+#     "salary" : 83000
+# },
+#     103:
+# {
+#     "name" : "Arun",
+#     "salary" : 43000
+# },
+#     104:
+# {
+#     "name" : "david",
+#     "salary" : 13000
+# },
+#     105:
+# {
+#     "name" : "Micheal",
+#     "salary" : 93000
+# },
+# }
+#
+# for name, amount in employees.items():
+#     if amount > 30000:
+#         print(f"More than 30000 {amount} and name{name}")
+#
+#     else:
+#         print(f"More than 30000 {amount} and name{name}")
+
+'''
+Create a dictionary containing five students and their marks. 
+Print only students who scored between 50 and 80.
+'''
+students = {
+    101:
+{
+    "name" : "Nandha",
+    "Mark" : 45
+},
+    102:
+{
+    "name" : "kumar",
+    "Mark" : 55
+},
+    103:
+{
+    "name" : "Arun",
+    "Mark" : 85
+},
+    104:
+{
+    "name" : "david",
+    "Mark" : 66
+},
+    105:
+{
+    "name" : "Micheal",
+    "Mark" : 55
+},
+}
+
+for name, marks in students.items():
+    mark = list[marks]
+    lowest = min(mark)
+    highest = max(mark)
+print(f"The lowest mark {lowest}")
+print(f"The highest mark {highest}")

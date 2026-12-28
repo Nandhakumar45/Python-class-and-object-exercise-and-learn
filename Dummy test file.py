@@ -115,69 +115,7 @@
 #       f"Low Marks{Low_marks}\n"
 #       f"Grade {grade}\n")
 
-# 1. LIST - Student names
-students = ["Arun", "Bala", "Kumar", "Ravi", "Suresh"]
 
-# 2. TUPLE - Available subjects
-subjects = ("Python", "Java", "SQL", "Testing")
-
-# 3. SET - Unique departments
-departments = {"Testing", "Development", "Database"}
-
-# 4. DICTIONARY - Student details
-student_details = {
-    101: {
-        "name": "Arun",
-        "department": "Testing",
-        "marks": [85, 90, 78, 88]
-    },
-    102: {
-        "name": "Bala",
-        "department": "Development",
-        "marks": [75, 80, 85, 90]
-    },
-    103: {
-        "name": "Kumar",
-        "department": "Database",
-        "marks": [90, 95, 88, 92]
-    },
-    104: {
-        "name": "Ravi",
-        "department": "Testing",
-        "marks": [45, 55, 60, 50]
-    },
-    105: {
-        "name": "Suresh",
-        "department": "Development",
-        "marks": [30, 35, 40, 25]
-    }
-}
-
-# TASK 1: Add a new student
-student_details[106] = {
-    "name": "Vijay",
-    "department": "Automation",
-    "marks": [88, 92, 85, 90]
-}
-
-students.append("Vijay")
-departments.add("Automation")
-
-# Remove a student
-student_details.pop(105)
-students.remove("Suresh")
-
-print("Updated Students:", students)
-
-
-# TASK 2: Display all student details
-print("\n----- STUDENT DETAILS -----")
-
-for student_id, details in student_details.items():
-    print("\nStudent ID:", student_id)
-    print("Name:", details["name"])
-    print("Department:", details["department"])
-    print("Marks:", details["marks"])
 
 
 

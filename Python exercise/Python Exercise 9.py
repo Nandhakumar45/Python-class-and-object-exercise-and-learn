@@ -383,41 +383,12 @@ Print employees earning more than ₹30,000.
 #     else:
 #         print(f"More than 30000 {amount} and name{name}")
 
-'''
-Create a dictionary containing five students and their marks. 
-Print only students who scored between 50 and 80.
-'''
-students = {
-    101:
-{
-    "name" : "Nandha",
-    "Mark" : 45
-},
-    102:
-{
-    "name" : "kumar",
-    "Mark" : 55
-},
-    103:
-{
-    "name" : "Arun",
-    "Mark" : 85
-},
-    104:
-{
-    "name" : "david",
-    "Mark" : 66
-},
-    105:
-{
-    "name" : "Micheal",
-    "Mark" : 55
-},
-}
+#1
 
-for name, marks in students.items():
-    mark = list[marks]
-    lowest = min(mark)
-    highest = max(mark)
-print(f"The lowest mark {lowest}")
-print(f"The highest mark {highest}")
+
+
+
+
+
+
+

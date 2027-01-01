@@ -28,3 +28,8 @@ name[::1]	Read normally, one character at a time
 name[::-1]	Reverse the entire string
 name[::2]	Skip one character each time
 name[::3]	Move three positions each time
+
+
+#4
+
+Python does not automatically reset variables when a loop starts its next iteration.
